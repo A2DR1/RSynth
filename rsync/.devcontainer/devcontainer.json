@@ -1,0 +1,5 @@
+{
+    "name": "EECS 498",
+    "dockerFile": "Dockerfile",
+    "remoteUser": "eecs498"
+}
